@@ -4,3 +4,8 @@ h1{color:#fff;font-size:40px;letter-spacing:-.5px;margin:0 0 8px}
 h2{color:#fff;font-size:20px;margin:32px 0 8px}
 a{color:#fff}
 p,li{color:#a1a1a6}
+table{border-collapse:collapse;width:100%;margin:16px 0;font-size:14px}
+th,td{text-align:left;vertical-align:top;padding:8px;border-bottom:1px solid #2c2c2e}
+th{color:#fff}td{color:#a1a1a6}
+code{color:#fff}
+.nav{margin-top:48px;font-size:14px}
